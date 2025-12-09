@@ -1,0 +1,364 @@
+/* ========================= */
+/* GENERAL RESET */
+/* ========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/* ========================= */
+/* HEADER / NAVBAR */
+/* ========================= */
+header {
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #003366;
+  color: white;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin: 0 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #ff9900;
+}
+
+.nav-right span i {
+  font-size: 20px;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* BANNER */
+/* ========================= */
+.banner {
+  height: 220px;
+  background: url('https://images.unsplash.com/photo-1563986768609-322da13575f3') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  padding-left: 50px;
+  background-blend-mode: multiply;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.banner h1 {
+  font-size: 45px;
+}
+
+.banner p {
+  font-size: 20px;
+}
+
+/* ========================= */
+/* LAYOUT */
+/* ========================= */
+.container {
+  display: flex;
+  padding: 30px;
+}
+
+/* LEFT FILTERS */
+.filters {
+  width: 25%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  height: fit-content;
+  margin-right: 20px;
+}
+
+.filters h3 {
+  margin-bottom: 10px;
+}
+
+.filters input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* ACCOUNT CARDS */
+.account-list {
+  width: 75%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  position: relative;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.view-btn {
+  display: none;
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  padding: 8px 14px;
+  background: #003366;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.card:hover .view-btn {
+   display: inline-block;
+  background: #003366;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* ========================= */
+/* PARTNER BANKS */
+/* ========================= */
+.partner-section {
+  background: white;
+  margin: 40px;
+  padding: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.partner-slider {
+  display: flex;
+  animation: slide 8s linear infinite;
+}
+
+.partner-slider img {
+  width: 120px;
+  margin-right: 40px;
+}
+
+@keyframes slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-60%); }
+}
+
+/* ========================= */
+/* NEWSLETTER */
+/* ========================= */
+.newsletter {
+  background: #003366;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.newsletter input {
+  padding: 10px;
+  width: 250px;
+  border: none;
+  border-radius: 5px;
+}
+
+.newsletter button {
+  padding: 10px 20px;
+  border: none;
+  background: orange;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter button:hover {
+  background: #ff9900;
+}
+
+/* ========================= */
+/* SERVICES */
+/* ========================= */
+.services {
+  padding: 40px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.services div {
+  background: white;
+  padding: 20px;
+  width: 28%;
+  border-radius: 8px;
+  box-shadow: 0 3px 7px rgba(0,0,0,0.1);
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+footer {
+  background: #222;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+footer .footer-box {
+  background: #003366;
+  width: 120px;
+  padding: 10px;
+  text-align: center;
+  margin: 0 auto 15px auto;
+  border-radius: 5px;
+}
+
+footer .social-icons {
+  margin-bottom: 15px;
+}
+
+footer .social-icons a {
+  font-size: 22px;
+  margin: 0 10px;
+  color: white;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+footer .social-icons a:hover {
+  color: #ff9900;
+}
+
+/* ========================= */
+/* TRANSACTION TABLE (single-account) */
+/* ========================= */
+.transaction-history table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.transaction-history th, 
+.transaction-history td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.transaction-history tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+.transaction-history tr:hover {
+  background: #ddd;
+}
+
+.transaction-success {
+  color: green;
+  font-weight: bold;
+}
+
+/* ========================= */
+/* ACCOUNT BUTTONS (single-account) */
+/* ========================= */
+.account-actions button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #003366;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.account-actions button:hover {
+  background: #ff9900;
+}
+
+
+/* ========================= */
+/* TRANSACTION HISTORY PAGE  */
+/* ========================= */
+
+.transaction-wrapper {
+  padding: 40px;
+}
+
+.transaction-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #003366;
+}
+
+.transaction-failed {
+  color: white;
+  background: red;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.transaction-box {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  width: 95%;
+  margin: auto;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transaction-table th {
+  background: #003366;
+  color: white;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.transaction-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.transaction-table tr:nth-child(even) {
+  background: #f7f7f7;
+}
+
+.transaction-table tr:hover {
+  background: #e8e8e8;
+  transition: 0.2s;
+}
+
+.transaction-success {
+  color: green;
+  font-weight: bold;
+}
